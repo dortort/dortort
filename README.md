@@ -68,6 +68,7 @@ A Chrome extension that finds the Amazon store that delivers a product to you fo
 - [gemini-actions](https://github.com/dortort/gemini-actions) — A collection of GitHub Actions powered by Google Gemini that automate repository workflows.
 - [keystone](https://github.com/dortort/keystone) — Open-source Electron app for AI-assisted software architecture (PRDs, TDDs, ADRs).
 - [moovit-client](https://github.com/dortort/moovit-client) — TypeScript client library for Moovit public transit API (route planning, real-time arrivals, and location search).
+- [open-change-stack](https://github.com/dortort/open-change-stack) — Open-source, zero-hosting layered code review for GitHub pull requests: a GitHub Action plus a Chrome extension, no servers.
 - [openclaw-aws](https://github.com/dortort/openclaw-aws) — Infrastructure and deployment automation for OpenClaw on AWS.
 - [openclaw-mailguard](https://github.com/dortort/openclaw-mailguard) — OpenClaw plugin for email prompt-injection mitigation with gated tool access.
 - [skills](https://github.com/dortort/skills) — Reusable agent skills for AI tools.
